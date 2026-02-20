@@ -1,0 +1,5 @@
+{
+  "name": "Aerodrome",
+  "description": "A multi-agent aviation assistant providing VFR procedures, weather insights, and local recommendations for pilots and travelers.",
+  "requestFramePermissions": []
+}
